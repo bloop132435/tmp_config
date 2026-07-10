@@ -24,7 +24,8 @@ return {
     fzf.register_ui_select()
 
     vim.keymap.set("n", "<C-p>", fzf.files, { desc = "Find files" })
-    vim.keymap.set("n", "<C-f>", fzf.grep_curbuf, { desc = "Grep current buffer" })
+    vim.keymap.set("n", "<C-f>", fzf.blines, { desc = "Search current buffer lines" })
+    vim.keymap.set("n", "<leader><C-f>", fzf.grep_curbuf, { desc = "Grep current buffer (rg)" })
     vim.keymap.set("n", "<C-r>", fzf.live_grep, { desc = "Grep all files" })
     vim.keymap.set("n", "<C-b>", fzf.buffers, { desc = "Open buffers" })
     vim.keymap.set("n", "<leader>fd", fzf.diagnostics_document, { desc = "Diagnostics (buffer)" })
