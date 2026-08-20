@@ -19,6 +19,11 @@ return {
           ["ctrl-t"] = actions.file_tabedit,
         },
       },
+      buffers = {
+        fzf_opts = {
+          ["--header-lines"] = "0",
+        },
+      },
     })
 
     fzf.register_ui_select()
@@ -30,5 +35,6 @@ return {
     vim.keymap.set("n", "<C-b>", fzf.buffers, { desc = "Open buffers" })
     vim.keymap.set("n", "<leader>fd", fzf.diagnostics_document, { desc = "Diagnostics (buffer)" })
     vim.keymap.set("n", "<leader>fw", fzf.diagnostics_workspace, { desc = "Diagnostics (workspace)" })
+    vim.keymap.set("n", "<leader>fb", fzf.lines, { desc = "Search open buffer lines" })
   end,
 }

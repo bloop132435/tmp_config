@@ -5,6 +5,15 @@ return {
     keys = {
       ["<bs>"] = "fold_toggle",
     },
+    modes = {
+      symbols = {
+        win = {
+          wo = {
+            wrap = true,
+          },
+        },
+      },
+    },
   },
   config = function(_, opts)
     require("trouble").setup(opts)

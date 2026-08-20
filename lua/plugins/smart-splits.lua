@@ -27,13 +27,17 @@ return {
           local fn = map[ch]
           if not fn then goto continue end -- everything else = nop
           fn()
-          local win = vim.api.nvim_get_current_win()
           if vim.api.nvim__redraw then
-            vim.api.nvim__redraw({ win = win, cursor = true, flush = true })
+            vim.api.nvim__redraw({ cursor = true, flush = true })
           else
-            vim.cmd("redraw")
+            vim.cmd("redraw!")
           end
           ::continue::
+        end
+        if vim.api.nvim__redraw then
+          vim.api.nvim__redraw({ cursor = true, flush = true })
+        else
+          vim.cmd("redraw!")
         end
         vim.notify("resize mode off")
       end,

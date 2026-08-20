@@ -60,6 +60,7 @@ vim.keymap.set({ "n", "v" }, "<leader><leader>p", '"+p', { desc = "Paste from sy
 
 vim.keymap.set("n", ";", "<C-w>", { desc = "Window command prefix" })
 vim.keymap.set("n", "U", "<C-r>", { desc = "Redo" })
+vim.keymap.set("n", "<leader><leader>a", "GVgg", { desc = "Select All" })
 vim.keymap.set("n", "<C-t>", "<cmd>terminal<cr>", { desc = "Open terminal in current window" })
 vim.keymap.set("n", "<C-[>", "<cmd>nohlsearch<cr>", { desc = "Clear search highlight" })
 
